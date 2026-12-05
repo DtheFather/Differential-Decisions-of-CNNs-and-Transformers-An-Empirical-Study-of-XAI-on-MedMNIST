@@ -107,7 +107,7 @@ Download the five $224 \times 224$ `.npz` archives (`pneumoniamnist_224.npz`, `d
 Open the unified evaluation notebook inside `NoteBooks/` (tested on Google Colab with an NVIDIA Tesla T4 16 GB GPU) and execute Cells 1–5 in order:
 1. **Cell 1–2:** Profiles model parameters/GFLOPs and verifies baseline test-set Accuracy & Macro-AUROC across all 30 checkpoints ($\text{Macro-AUROC} > 0.55$).
 2. **Cell 3–4:** Runs the deterministic XAI telemetry engine (`seed = 42`) across all 5 XAI techniques (Grad-CAM, Attention Rollout, Chefer-Adapted Attribution, 50-step Integrated Gradients, and continuous-weight 250-sample LIME) on 100 test images per checkpoint.
-3. **Cell 5:** Runs Friedman, Holm–Bonferroni Wilcoxon, and Mann–Whitney $U$ tests and exports summary tables and 300-DPI paper figures.
+3. **Cell 5:** Runs Friedman, Holm–Bonferroni Wilcoxon, and Mann–Whitney $U$ tests and exports summary tables and paper figures.
 
 ---
 
