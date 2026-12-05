@@ -111,14 +111,3 @@ Open the unified evaluation notebook inside `NoteBooks/` (tested on Google Colab
 
 ---
 
-## Citation
-
-If you use these checkpoints or the unified evaluation framework in your research, please cite our paper:
-
-```bibtex
-@inproceedings{yeola2026differential,
-  author    = {Yeola, Atharva and Upadhyay, Paras and Daddagol, Laxmi and Rana, Chetan and Saha, Rahul},
-  title     = {Differential Decisions of CNNs and Transformers: An Empirical Study of XAI on MedMNIST},
-  year      = {2026}
-}
-```
